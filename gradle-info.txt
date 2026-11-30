@@ -1,0 +1,119 @@
+Initialized native services in: C:\Users\26378\.gradle\native
+Initialized jansi services in: C:\Users\26378\.gradle\native
+The client will now receive all logging from the daemon (pid: 22916). The daemon log file: C:\Users\26378\.gradle\daemon\9.5.0\daemon-22916.out.log
+Starting 3rd build in daemon [uptime: 30 mins 31.222 secs, performance: 99%, GC rate: 0.00/s, heap usage: 0% of 2 GiB]
+Using 4 worker leases.
+Operational build model parameters: {cachingModelBuilding=false, configurationCache=false, configurationCacheDisabledReason=null, configurationCacheParallelLoad=false, configurationCacheParallelStore=false, configureOnDemand=false, invalidateCoupledProjects=false, isolatedProjects=false, modelAsProjectDependency=false, modelBuilding=false, parallelModelBuilding=false, parallelProjectConfiguration=false, parallelProjectExecution=false, resilientModelBuilding=false}
+Now considering [C:\Users\26378\AndroidStudioProjects\MAEH1] as hierarchies to watch
+Watching the file system is configured to be enabled if available
+File system watching is active
+Starting Build
+Resolved plugin [id: 'org.gradle.toolchains.foojay-resolver-convention', version: '1.0.0']
+Settings evaluated using settings file 'C:\Users\26378\AndroidStudioProjects\MAEH1\settings.gradle.kts'.
+Projects loaded. Root project using build file 'C:\Users\26378\AndroidStudioProjects\MAEH1\build.gradle.kts'.
+Included projects: [root project 'MAEH1', project ':app', project ':desktopApp', project ':shared']
+
+> Configure project :
+Evaluating root project 'MAEH1' using build file 'C:\Users\26378\AndroidStudioProjects\MAEH1\build.gradle.kts'.
+Resolved plugin [id: 'com.android.application', version: '9.3.1', apply: false]
+Resolved plugin [id: 'org.jetbrains.kotlin.plugin.compose', version: '2.2.10', apply: false]
+Resolved plugin [id: 'org.jetbrains.kotlin.jvm', version: '2.2.10', apply: false]
+Resolved plugin [id: 'org.jetbrains.kotlin.multiplatform', version: '2.2.10', apply: false]
+Resolved plugin [id: 'org.jetbrains.compose', version: '1.8.2', apply: false]
+Resolved plugin [id: 'com.android.kotlin.multiplatform.library', version: '9.3.1', apply: false]
+Resolved plugin [id: 'com.android.lint', version: '9.3.1', apply: false]
+Resolved plugin [id: 'com.google.gms.google-services', version: '4.5.0', apply: false]
+
+> Configure project :app
+Evaluating project ':app' using build file 'C:\Users\26378\AndroidStudioProjects\MAEH1\app\build.gradle.kts'.
+Resolved plugin [id: 'com.android.application', version: '9.3.1']
+Resolved plugin [id: 'org.jetbrains.kotlin.plugin.compose', version: '2.2.10']
+Resolved plugin [id: 'com.google.gms.google-services']
+Build babd4693-38e2-45cd-8f62-933c992b13cc is started
+Using default execution profile
+Detected Android Gradle Plugin compose compiler configuration
+Detected Android Gradle Plugin compose compiler configuration
+Detected Android Gradle Plugin compose compiler configuration
+Detected Android Gradle Plugin compose compiler configuration
+
+> Configure project :desktopApp
+Evaluating project ':desktopApp' using build file 'C:\Users\26378\AndroidStudioProjects\MAEH1\desktopApp\build.gradle.kts'.
+Resolved plugin [id: 'org.jetbrains.kotlin.jvm', version: '2.2.10']
+Resolved plugin [id: 'org.jetbrains.compose', version: '1.8.2']
+Resolved plugin [id: 'org.jetbrains.kotlin.plugin.compose', version: '2.2.10']
+Resolved plugin [id: 'org.jetbrains.kotlin.plugin.serialization', version: '2.2.10']
+Using Kotlin Gradle Plugin gradle813 variant
+kotlin scripting plugin: created the scripting discovery configuration: kotlinScriptDef
+kotlin scripting plugin: created the scripting discovery configuration: testKotlinScriptDef
+Configure java-only compose resources
+Configure compose resources generation
+Configure 'map(provider(?))' class generation for main
+Configure resource accessors generation for main
+Configure resource accessors generation for test
+Configure actual resource collectors generation for main
+Configure main resources for '' target
+Configure test resources for '' target
+Check that new 'org.jetbrains.kotlin.plugin.compose' was applied
+
+> Configure project :shared
+Evaluating project ':shared' using build file 'C:\Users\26378\AndroidStudioProjects\MAEH1\shared\build.gradle.kts'.
+Resolved plugin [id: 'org.jetbrains.kotlin.multiplatform', version: '2.2.10']
+Resolved plugin [id: 'com.android.kotlin.multiplatform.library', version: '9.3.1']
+Resolved plugin [id: 'com.android.lint', version: '9.3.1']
+Using Kotlin Gradle Plugin gradle813 variant
+Created androidJvm target
+kotlin scripting plugin: created the scripting discovery configuration: kotlinScriptDef
+Created compile task: compileAndroidMain
+Using default execution profile
+kotlin scripting plugin: created the scripting discovery configuration: hostTestKotlinScriptDef
+Created compile task: compileAndroidHostTest
+kotlin scripting plugin: created the scripting discovery configuration: deviceTestKotlinScriptDef
+Created compile task: compileAndroidDeviceTest
+kotlin scripting plugin: created the scripting discovery configuration: kotlinScriptDef
+kotlin scripting plugin: created the scripting discovery configuration: testKotlinScriptDef
+compileSdkVersion=android-36.1
+w: Disabled Kotlin/Native Targets
+The following Kotlin/Native targets cannot be built on this machine and are disabled:
+iosArm64, iosSimulatorArm64, iosX64
+Solution: To hide this message, add 'kotlin.native.ignoreDisabledTargets=true' to the Gradle properties.
+
+All projects evaluated.
+Task name matched 'help'
+Selected primary task 'help' from project :
+Tasks to be executed: [task ':help']
+Tasks that were excluded: []
+Resolve mutations for :help (Thread[#105,Execution worker,5,main]) started.
+:help (Thread[#105,Execution worker,5,main]) started.
+
+> Task :help
+Caching disabled for task ':help' because:
+  Build cache is disabled
+Task ':help' is not up-to-date because:
+  Task has not declared any outputs despite executing actions.
+
+Welcome to Gradle 9.5.0.
+
+To run a build, run gradlew <task> ...
+
+To see a list of available tasks, run gradlew tasks
+
+To see more detail about a task, run gradlew help --task <task>
+
+To see a list of command-line options, run gradlew --help
+
+For more detail on using Gradle, see https://docs.gradle.org/9.5.0/userguide/command_line_interface.html
+
+For troubleshooting, visit https://help.gradle.org
+Build babd4693-38e2-45cd-8f62-933c992b13cc is closed
+
+[Incubating] Problems report is available at: file:///C:/Users/26378/AndroidStudioProjects/MAEH1/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.5.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 5s
+1 actionable task: 1 executed
+Watched directory hierarchies: []

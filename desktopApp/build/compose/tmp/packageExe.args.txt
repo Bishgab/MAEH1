@@ -1,0 +1,37 @@
+--input
+"C:\\Users\\26378\\AndroidStudioProjects\\MAEH1\\desktopApp\\build\\compose\\tmp\\packageExe\\libs"
+--runtime-image
+"C:\\Users\\26378\\AndroidStudioProjects\\MAEH1\\desktopApp\\build\\compose\\tmp\\main\\runtime"
+--resource-dir
+"C:\\Users\\26378\\AndroidStudioProjects\\MAEH1\\desktopApp\\build\\compose\\tmp\\resources"
+--java-options
+"'-Dcompose.application.resources.dir=$APPDIR\\resources'"
+--main-jar
+"desktopApp-822d68b8e7e2b020ba28ee11f5c469a5.jar"
+--main-class
+"com.example.maeh1.desktop.MainKt"
+--icon
+"C:\\Users\\26378\\AndroidStudioProjects\\MAEH1\\desktopApp\\build\\compose\\default-resources\\1.8.2\\default-icon-windows.ico"
+--java-options
+"'-Dcompose.application.configure.swing.globals=true'"
+--java-options
+"'-Dskiko.library.path=$APPDIR'"
+--resource-dir
+"C:\\Users\\26378\\AndroidStudioProjects\\MAEH1\\desktopApp\\build\\compose\\tmp\\resources"
+--win-dir-chooser
+--win-shortcut
+--win-menu
+--win-menu-group
+"MAEH"
+--type
+"exe"
+--dest
+"C:\\Users\\26378\\AndroidStudioProjects\\MAEH1\\desktopApp\\build\\compose\\binaries\\main\\exe"
+--name
+"MAEH School Management System"
+--description
+"MAEH School Management System"
+--app-version
+"1.0.0"
+--vendor
+"MAEH"
